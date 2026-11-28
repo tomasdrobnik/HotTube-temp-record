@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "gen": 7,
-  "updated": 1795880006441,
+  "updated": 1795880027533,
   "updatedBy": "iPhone",
   "session": {
     "mode": "heat",
@@ -12,11 +12,27 @@
     "heatStart": 1795879200000
   },
   "csv": [],
-  "manual": [],
+  "manual": [
+    {
+      "id": "m_xokdoak4lkme",
+      "t": 1795879980000,
+      "T": 32.1,
+      "mix": false,
+      "bath": false,
+      "bathEnd": false,
+      "stoke": true,
+      "note": "",
+      "mod": 1795880026021,
+      "amb": -2.3,
+      "ambSrc": "pred"
+    }
+  ],
   "stoke": {
     "interval": 30,
-    "next": null,
-    "log": []
+    "next": 1795881780000,
+    "log": [
+      1795879980000
+    ]
   },
   "filt": {
     "factor": 3,
