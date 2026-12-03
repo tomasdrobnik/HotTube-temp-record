@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "gen": 7,
-  "updated": 1796336474739,
+  "updated": 1796336655390,
   "updatedBy": "iPhone",
   "session": {
     "mode": "heat",
@@ -77,10 +77,10 @@
       "T": 38.6,
       "mix": false,
       "bath": false,
-      "bathEnd": false,
+      "bathEnd": true,
       "stoke": true,
       "note": "",
-      "mod": 1795887853866,
+      "mod": 1796336653884,
       "amb": -3.1,
       "ambSrc": "pred"
     }
