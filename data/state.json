@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "gen": 10,
-  "updated": 1798553633402,
+  "updated": 1798553741533,
   "updatedBy": "iPhone",
   "session": {
     "mode": "heat",
@@ -9,7 +9,7 @@
     "coolStart": null,
     "coolThr": 10,
     "coolTa": null,
-    "heatStart": 1798553340000
+    "heatStart": null
   },
   "csv": [
     {
