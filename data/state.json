@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "gen": 10,
-  "updated": 1798575858138,
+  "updated": 1798575911655,
   "updatedBy": "iPhone",
   "session": {
-    "mode": "heat",
+    "mode": "cool",
     "target": 40,
-    "coolStart": null,
+    "coolStart": 1798575840000,
     "coolThr": 10,
     "coolTa": null,
     "heatStart": null
