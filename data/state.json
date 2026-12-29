@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "gen": 10,
-  "updated": 1798564114265,
+  "updated": 1798564506618,
   "updatedBy": "iPhone",
   "session": {
     "mode": "heat",
@@ -93,16 +93,30 @@
       "mod": 1798564112746,
       "amb": 6.3,
       "ambSrc": "pred"
+    },
+    {
+      "id": "m_7buzkv26v9xl",
+      "t": 1798564500000,
+      "T": 23,
+      "mix": false,
+      "bath": false,
+      "bathEnd": false,
+      "stoke": true,
+      "note": "",
+      "mod": 1798564505096,
+      "amb": 6.3,
+      "ambSrc": "pred"
     }
   ],
   "stoke": {
     "interval": 30,
-    "next": 1798563600000,
+    "next": 1798566300000,
     "log": [
       1798553340000,
       1798555140000,
       1798557240000,
-      1798561800000
+      1798561800000,
+      1798564500000
     ]
   },
   "filt": {
