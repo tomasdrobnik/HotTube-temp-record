@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "gen": 11,
-  "updated": 1798725133179,
+  "updated": 1798732929170,
   "updatedBy": "iPhone",
   "session": {
     "mode": "heat",
@@ -34,6 +34,19 @@
       "note": "",
       "mod": 1798725131660,
       "amb": 6.7,
+      "ambSrc": "pred"
+    },
+    {
+      "id": "m_xhoakll177er",
+      "t": 1798729620000,
+      "T": 41.8,
+      "mix": true,
+      "bath": false,
+      "bathEnd": false,
+      "stoke": false,
+      "note": "",
+      "mod": 1798729664066,
+      "amb": 6.2,
       "ambSrc": "pred"
     }
   ],
